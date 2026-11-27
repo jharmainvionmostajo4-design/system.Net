@@ -52,8 +52,63 @@ tailwind.config = {
   ::-webkit-scrollbar-thumb:hover {
     background: #754653;
   }
+  button {
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(117, 70, 83, 0.18);
+}
+
+.add:hover {
+    background-color: var(--dark);
+    color: white;
+}
+
+.checkout-btn:hover {
+    background-color: var(--pink);
+    color: white;
+}
+
+.place-order:hover {
+    background-color: var(--pink);
+    color: white;
+}
+
+.remove:hover {
+    background-color: var(--dark);
+    color: white;
+}
+
+.quantity button:hover {
+    background-color: var(--dark);
+    color: white;
+}
+
+.category:hover {
+    background-color: var(--dark);
+    color: white;
+}
+
+button:active {
+    transform: scale(0.96);
+}
+
+button:focus-visible,
+a:focus-visible {
+    outline: 2px solid var(--pink);
+    outline-offset: 4px;
+}
+
+@media (hover: none) {
+    button:hover {
+        transform: none;
+        box-shadow: none;
+    }
+}
 </style>
-</head>
 
 <body class="bg-bliss-cream text-bliss-brown font-sans antialiased selection:bg-bliss-pink selection:text-white">
 
